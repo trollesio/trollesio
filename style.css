@@ -1,0 +1,175 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f2eeff;
+    margin: 0;
+    padding: 0;
+}
+
+.encabezado {
+    background-color: #8b5fcf;
+    padding: 30px 20px;
+    text-align: center;
+    border-radius:0 0 30px 30px;
+}
+
+.encabezado h1 {
+    color: white;
+    margin: 0;
+    font-size: 28px;
+}
+
+.contenedor {
+    width: 85%;
+    max-width: 700px;
+    margin: 30px auto;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: left;
+}
+
+#bienvenida {
+    padding-bottom: 20px;
+    border-bottom: 1px solid #e0d4f7;
+}
+
+#bienvenida h2 {
+    color: #8b5fcf;
+    font-size: 22px;
+    text-align: center;
+}
+
+#bienvenida img {
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 20px auto;
+}
+
+#bienvenida p {
+    color: gray;
+    line-height: 1.7;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+}
+
+ul li {
+    margin-bottom: 10px;
+}
+
+ul li a {
+    display: block;
+    background-color: #e0d4f7;
+    color: #6a3fa8;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 12px;
+    font-weight: bold;
+    text-align: center;
+}
+
+ul li a:hover {
+    background-color: #8b5fcf;
+    color: white;
+}
+
+.listaFases {
+    width: 85%;
+    max-width: 700px;
+    margin: 20px auto;
+}
+
+.listaFases div {
+    background-color: #ffffff;
+    border-radius: 20px;
+    padding: 25px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.listaFases div h2 {
+    color: #8b5fcf;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.listaFases div img {
+    border-radius: 15px;
+    width: 100%;
+    max-width: 300px;
+    height: 250px;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.listaFases div p {
+    color: gray;
+    line-height: 1.7;
+    text-align: left;
+}
+
+.formulario {
+    width: 85%;
+    max-width: 700px;
+    margin: 20px auto 40px auto;
+    background-color: #ffffff;
+    border-radius: 20px;
+    padding: 25px;
+}
+
+.formulario h2 {
+    color: #8b5fcf;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.formulario label {
+    display: block;
+    color: gray;
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.formulario input,
+.formulario textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1.5px solid #e0d4f7;
+    border-radius: 12px;
+    font-size: 15px;
+    margin-bottom: 15px;
+    box-sizing: border-box;
+    outline: none;
+}
+
+.formulario input:focus,
+.formulario textarea:focus {
+    border-color: #8b5fcf;
+}
+
+.formulario textarea {
+    height: 120px;
+    resize: none;
+}
+
+.formulario button {
+    background-color: #8b5fcf;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+}
+
+.formulario button:hover {
+    background-color: #6a3fa8;
+}
